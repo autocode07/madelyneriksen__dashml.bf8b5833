@@ -1,0 +1,10 @@
+setuptools
+wheel
+twine
+pytest
+pytest-cov
+black
+mypy
+sphinx
+recommonmark
+-r requirements.txt
