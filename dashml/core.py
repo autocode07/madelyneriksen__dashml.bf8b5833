@@ -69,10 +69,7 @@ _ = Builder()
 
 def safe(var: Child) -> Child:
     """Mark a value as safe."""
-    if isinstance(var, Element):
-        return var
-    else:
-        return str(var)
+    return var
 
 
 # Like `className` or `htmlFor` in React.
